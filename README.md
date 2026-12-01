@@ -22,7 +22,6 @@ Aspiring front-end developer studying AAS Computer Programming at El Paso Commun
 
 - Building the Trailer Load Planner
 - Working through The Odin Project (Full Stack JavaScript path)
-- Preparing to learn full-stack development
 
 ## 🎲 Outside of Code
 
