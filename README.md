@@ -14,7 +14,7 @@ Aspiring front-end developer studying AAS Computer Programming at El Paso Commun
 
 ## 🚀 Projects
 
-- **[TaskTracker](https://github.com/BlackCat13656/to-do-list)**: a todo list app where you create projects and fill each one with todos that have a title, description, due date, and priority. Built with vanilla JavaScript and webpack. [Live demo](https://blackcat13656.github.io/to-do-list/)
+- **[TaskTracker](https://github.com/BlackCat13656/to-do-list)**: a todo list app where you create projects and fill each one with todos that have a title, description, due date, and priority. Built with vanilla JavaScript and webpack.
 - **[Trailer Load Planner](https://github.com/BlackCat13656/trailer-load-planner)** *(in progress)*: a drag-and-drop planner for loading pallets into a 48 ft or 53 ft trailer grid, with live space and weight tracking. Built with vanilla JavaScript.
 - **[Wild West Card Shuffler](https://github.com/BlackCat13656/card-shuffler)**: a Wild West themed card shuffler with a shuffle function I wrote myself and a restart option. Built with HTML, CSS, and JavaScript.
 - **[Vanilla JS Projects](https://github.com/BlackCat13656/vanillaJsProjects.git)**: a collection of small JavaScript apps built to practice DOM manipulation, async/await, and APIs.
